@@ -1,0 +1,1962 @@
+{
+  "audit_title": "RED ORDERS — Hypothetical bug audit",
+  "game": "RED ORDERS",
+  "version": "v0.1.0",
+  "build": "506b384e",
+  "website": "https://play.redorders.com",
+  "disclaimer": "These are hypothetical test candidates, not confirmed defects.",
+  "total_test_cases": 324,
+  "categories": [
+    {
+      "category_id": 1,
+      "category_name": "Unit movement and pathfinding",
+      "default_priority": "High",
+      "test_cases": [
+        {
+          "id": 1,
+          "description": "Units get permanently stuck against cliffs or walls.",
+          "status": "untested",
+          "priority": "High"
+        }
+      ]
+    },
+    {
+      "category_id": 2,
+      "category_name": "Units cannot navigate around friendly buildings.",
+      "default_priority": "High",
+      "test_cases": [
+        {
+          "id": 3,
+          "description": "Units become stuck when several units receive the same destination.",
+          "status": "untested"
+        },
+        {
+          "id": 4,
+          "description": "Units overlap instead of avoiding one another.",
+          "status": "untested"
+        },
+        {
+          "id": 5,
+          "description": "Units attempt to travel through impassable terrain.",
+          "status": "untested"
+        },
+        {
+          "id": 6,
+          "description": "Units get stuck at narrow bridges.",
+          "status": "untested"
+        },
+        {
+          "id": 7,
+          "description": "Units cannot cross between land and water correctly.",
+          "status": "untested"
+        },
+        {
+          "id": 8,
+          "description": "Units take excessively long routes around obstacles.",
+          "status": "untested"
+        },
+        {
+          "id": 9,
+          "description": "Units stop moving when their target is destroyed.",
+          "status": "untested"
+        },
+        {
+          "id": 10,
+          "description": "Units continue moving toward an old destination after receiving a new order.",
+          "status": "untested"
+        },
+        {
+          "id": 11,
+          "description": "Units oscillate between two destinations.",
+          "status": "untested"
+        },
+        {
+          "id": 12,
+          "description": "Units become stuck at map boundaries.",
+          "status": "untested"
+        },
+        {
+          "id": 13,
+          "description": "Attack-move causes units to ignore nearby enemies.",
+          "status": "untested"
+        },
+        {
+          "id": 14,
+          "description": "Units fail to resume their original movement after combat.",
+          "status": "untested"
+        },
+        {
+          "id": 15,
+          "description": "Selected units move when the player clicks the interface rather than the battlefield.",
+          "status": "untested"
+        },
+        {
+          "id": 16,
+          "description": "Double-click selection selects units outside the visible screen.",
+          "status": "untested"
+        },
+        {
+          "id": 17,
+          "description": "Group movement causes units to become separated indefinitely.",
+          "status": "untested"
+        },
+        {
+          "id": 18,
+          "description": "Units move at different speeds after pausing and resuming.",
+          "status": "untested"
+        },
+        {
+          "id": 19,
+          "description": "Units become trapped between buildings placed close together.",
+          "status": "untested"
+        },
+        {
+          "id": 20,
+          "description": "Units cannot recover from an invalid path after terrain changes.",
+          "status": "untested"
+        },
+        {
+          "id": 2,
+          "description": "Combat and damage",
+          "status": "untested"
+        },
+        {
+          "id": 21,
+          "description": "Units attack through walls or other obstacles.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 22,
+          "description": "Projectiles pass through terrain.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 23,
+          "description": "Projectiles hit the wrong target.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 24,
+          "description": "Units deal damage after being destroyed.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 25,
+          "description": "Units continue firing after losing their target.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 26,
+          "description": "Two units attacking simultaneously cause incorrect damage calculations.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 27,
+          "description": "Armor values are ignored.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 28,
+          "description": "Damage modifiers are applied twice.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 29,
+          "description": "Units receive negative damage and accidentally heal.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 30,
+          "description": "Damage over time continues after a unit dies.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 31,
+          "description": "Splash damage affects units outside its intended radius.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 32,
+          "description": "Friendly fire occurs unexpectedly.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 33,
+          "description": "Units cannot attack enemies at maximum range.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 34,
+          "description": "Units attack targets outside their firing range.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 35,
+          "description": "Missiles disappear without dealing damage.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 36,
+          "description": "Explosions damage units multiple times.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 37,
+          "description": "Units become invulnerable for longer than intended.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 38,
+          "description": "A unit's health becomes negative without triggering destruction.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 39,
+          "description": "Attack speed changes after changing game speed.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 40,
+          "description": "Combat calculations differ between clients in multiplayer.",
+          "status": "untested",
+          "priority": "High"
+        }
+      ]
+    },
+    {
+      "category_id": 3,
+      "category_name": "Economy and resource management",
+      "default_priority": "High",
+      "test_cases": [
+        {
+          "id": 41,
+          "description": "Harvesters collect ore without reaching the ore field.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 42,
+          "description": "Harvesters generate resources without returning to a refinery.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 43,
+          "description": "Multiple harvesters collect the same resource simultaneously.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 44,
+          "description": "Ore never depletes.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 45,
+          "description": "Ore regenerates unexpectedly.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 46,
+          "description": "Resources are awarded twice after a harvesting operation.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 47,
+          "description": "Resources disappear when a harvester is destroyed.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 48,
+          "description": "Selling buildings gives more credits than originally spent.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 49,
+          "description": "Cancelling construction refunds more money than intended.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 50,
+          "description": "Cancelling construction fails to refund money.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 51,
+          "description": "Resources become negative after simultaneous purchases.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 52,
+          "description": "Resource storage limits can be bypassed.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 53,
+          "description": "Players can spend resources they do not have.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 54,
+          "description": "Resource income continues after defeat.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 55,
+          "description": "Economy calculations change incorrectly when the game is paused.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 56,
+          "description": "Losing a refinery does not affect resource delivery.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 57,
+          "description": "Destroyed harvesters still generate income.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 58,
+          "description": "Resource values differ between the host and clients.",
+          "status": "untested",
+          "priority": "High"
+        }
+      ]
+    },
+    {
+      "category_id": 4,
+      "category_name": "Building and construction",
+      "default_priority": null,
+      "test_cases": [
+        {
+          "id": 59,
+          "description": "Buildings can be placed inside other buildings.",
+          "status": "untested"
+        },
+        {
+          "id": 60,
+          "description": "Buildings can be placed on impassable terrain.",
+          "status": "untested"
+        },
+        {
+          "id": 61,
+          "description": "Buildings can be placed outside the map.",
+          "status": "untested"
+        },
+        {
+          "id": 62,
+          "description": "Buildings can overlap ore deposits.",
+          "status": "untested"
+        },
+        {
+          "id": 63,
+          "description": "Buildings can be constructed without sufficient resources.",
+          "status": "untested"
+        },
+        {
+          "id": 64,
+          "description": "Construction continues after the building queue is cancelled.",
+          "status": "untested"
+        },
+        {
+          "id": 65,
+          "description": "Production queues duplicate units.",
+          "status": "untested"
+        },
+        {
+          "id": 66,
+          "description": "Building placement consumes resources twice.",
+          "status": "untested"
+        },
+        {
+          "id": 67,
+          "description": "Destroying a production building does not cancel its queue.",
+          "status": "untested"
+        },
+        {
+          "id": 68,
+          "description": "Buildings become indestructible after being repaired.",
+          "status": "untested"
+        },
+        {
+          "id": 69,
+          "description": "Construction progress resets unexpectedly.",
+          "status": "untested"
+        },
+        {
+          "id": 70,
+          "description": "Buildings can be placed directly on enemy units.",
+          "status": "untested"
+        },
+        {
+          "id": 71,
+          "description": "Buildings can be placed in enemy territory when they shouldn't be.",
+          "status": "untested"
+        },
+        {
+          "id": 72,
+          "description": "Construction is possible while the player is defeated.",
+          "status": "untested"
+        },
+        {
+          "id": 73,
+          "description": "Building placement becomes inaccurate at different zoom levels.",
+          "status": "untested"
+        },
+        {
+          "id": 74,
+          "description": "Building footprints are not correctly aligned with the grid.",
+          "status": "untested"
+        },
+        {
+          "id": 75,
+          "description": "Building queues continue after the game ends.",
+          "status": "untested"
+        }
+      ]
+    },
+    {
+      "category_id": 5,
+      "category_name": "AI and Skirmish",
+      "default_priority": null,
+      "test_cases": [
+        {
+          "id": 76,
+          "description": "AI stops building after losing its starting base.",
+          "status": "untested"
+        },
+        {
+          "id": 77,
+          "description": "AI does not rebuild destroyed structures.",
+          "status": "untested"
+        },
+        {
+          "id": 78,
+          "description": "AI gets stuck repeatedly trying to build an invalid structure.",
+          "status": "untested"
+        },
+        {
+          "id": 79,
+          "description": "AI attacks neutral objects instead of enemy players.",
+          "status": "untested"
+        },
+        {
+          "id": 80,
+          "description": "AI ignores nearby enemy units.",
+          "status": "untested"
+        },
+        {
+          "id": 81,
+          "description": "AI sends all its forces into a single defensive structure.",
+          "status": "untested"
+        },
+        {
+          "id": 82,
+          "description": "AI does not defend its resource collectors.",
+          "status": "untested"
+        },
+        {
+          "id": 83,
+          "description": "AI cannot navigate certain maps.",
+          "status": "untested"
+        },
+        {
+          "id": 84,
+          "description": "AI becomes inactive after a pause.",
+          "status": "untested"
+        },
+        {
+          "id": 85,
+          "description": "AI produces units without sufficient resources.",
+          "status": "untested"
+        },
+        {
+          "id": 86,
+          "description": "AI difficulty changes only its starting resources rather than its behavior.",
+          "status": "untested"
+        },
+        {
+          "id": 87,
+          "description": "Easy AI becomes unexpectedly aggressive.",
+          "status": "untested"
+        },
+        {
+          "id": 88,
+          "description": "Hard AI stops producing units after a long match.",
+          "status": "untested"
+        },
+        {
+          "id": 89,
+          "description": "AI does not recognize that it has lost.",
+          "status": "untested"
+        },
+        {
+          "id": 90,
+          "description": "AI gets stuck in an infinite build-and-cancel loop.",
+          "status": "untested"
+        }
+      ]
+    },
+    {
+      "category_id": 6,
+      "category_name": "Multiplayer and synchronization",
+      "default_priority": "Critical",
+      "test_cases": [
+        {
+          "id": 91,
+          "description": "Two players can join the same slot.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 92,
+          "description": "A player can join a match after it has started.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 93,
+          "description": "Disconnected players remain in the lobby indefinitely.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 94,
+          "description": "Reconnecting creates a duplicate player.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 95,
+          "description": "The room code changes unexpectedly.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 96,
+          "description": "Two rooms receive the same room code.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 97,
+          "description": "A player can start a match before everyone is ready.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 98,
+          "description": "The host can leave without transferring host authority.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 99,
+          "description": "The match continues with incorrect player ownership after a disconnect.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 100,
+          "description": "Players see different unit positions.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 101,
+          "description": "Players see different health values.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 102,
+          "description": "Different clients calculate combat results differently.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 103,
+          "description": "Multiplayer game speed differs between players.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 104,
+          "description": "Chat messages appear twice.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 105,
+          "description": "Chat messages arrive out of order.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 106,
+          "description": "Chat messages disappear after reconnecting.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 107,
+          "description": "A player can send excessively long chat messages.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 108,
+          "description": "A player can send malformed messages that break the chat interface.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 109,
+          "description": "Room privacy settings are not enforced.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 110,
+          "description": "Spectators can issue gameplay commands.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 111,
+          "description": "A player can control another player's units.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 112,
+          "description": "A player can submit commands after resigning.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 113,
+          "description": "Reconnecting restores an outdated game state.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 114,
+          "description": "High latency causes commands to execute twice.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 115,
+          "description": "Simultaneous victory conditions produce inconsistent results.",
+          "status": "untested",
+          "priority": "Critical"
+        }
+      ]
+    },
+    {
+      "category_id": 7,
+      "category_name": "Multiplayer security and cheating",
+      "default_priority": "Critical",
+      "test_cases": [
+        {
+          "id": 116,
+          "description": "Clients can modify their local resource values.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 117,
+          "description": "Clients can manipulate unit health.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 118,
+          "description": "Clients can send impossible movement commands.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 119,
+          "description": "Clients can create units without paying.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 120,
+          "description": "Clients can modify game speed without authorization.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 121,
+          "description": "Clients can impersonate another player.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 122,
+          "description": "Clients can submit fake victory messages.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 123,
+          "description": "Clients can manipulate match results.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 124,
+          "description": "Clients can bypass room passwords or access restrictions.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 125,
+          "description": "Clients can send unauthorized building commands.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 126,
+          "description": "Clients can manipulate their own ranking points.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 127,
+          "description": "Clients can repeatedly submit the same reward event.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 128,
+          "description": "Clients can modify their faction after the match starts.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 129,
+          "description": "Clients can exploit reconnecting to duplicate units.",
+          "status": "untested",
+          "priority": "Critical"
+        },
+        {
+          "id": 130,
+          "description": "Clients can send invalid game-state updates that crash another client.",
+          "status": "untested",
+          "priority": "Critical"
+        }
+      ]
+    },
+    {
+      "category_id": 8,
+      "category_name": "Victory and defeat conditions",
+      "default_priority": null,
+      "test_cases": [
+        {
+          "id": 131,
+          "description": "A player wins after destroying the wrong buildings.",
+          "status": "untested"
+        },
+        {
+          "id": 132,
+          "description": "A player loses despite having surviving buildings.",
+          "status": "untested"
+        },
+        {
+          "id": 133,
+          "description": "MCVs are counted incorrectly as buildings.",
+          "status": "untested"
+        },
+        {
+          "id": 134,
+          "description": "Barriers are counted as buildings despite the stated rules.",
+          "status": "untested"
+        },
+        {
+          "id": 135,
+          "description": "Simultaneous elimination produces no winner.",
+          "status": "untested"
+        },
+        {
+          "id": 136,
+          "description": "A disconnected player is incorrectly declared defeated.",
+          "status": "untested"
+        },
+        {
+          "id": 137,
+          "description": "Victory is triggered before the last unit is destroyed.",
+          "status": "untested"
+        },
+        {
+          "id": 138,
+          "description": "A player can continue playing after defeat.",
+          "status": "untested"
+        },
+        {
+          "id": 139,
+          "description": "A draw is declared when one player should win.",
+          "status": "untested"
+        },
+        {
+          "id": 140,
+          "description": "The match never ends after all victory conditions are satisfied.",
+          "status": "untested"
+        },
+        {
+          "id": 141,
+          "description": "Destroying and rebuilding a command structure causes incorrect victory detection.",
+          "status": "untested"
+        },
+        {
+          "id": 142,
+          "description": "Changing victory rules does not update the current match.",
+          "status": "untested"
+        },
+        {
+          "id": 143,
+          "description": "A player wins by destroying neutral structures.",
+          "status": "untested"
+        },
+        {
+          "id": 144,
+          "description": "Resigning does not properly end the match.",
+          "status": "untested"
+        }
+      ]
+    },
+    {
+      "category_id": 9,
+      "category_name": "Map editor and community maps",
+      "default_priority": "High",
+      "test_cases": [
+        {
+          "id": 145,
+          "description": "Map dimensions exceed supported limits.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 146,
+          "description": "Map editor allows invalid terrain combinations.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 147,
+          "description": "Units spawn inside buildings.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 148,
+          "description": "Starting positions overlap.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 149,
+          "description": "Starting positions appear outside map boundaries.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 150,
+          "description": "Ore deposits spawn inside impassable terrain.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 151,
+          "description": "Map editor undo does not restore the previous state.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 152,
+          "description": "Undo removes more changes than intended.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 153,
+          "description": "Redo restores incorrect terrain.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 154,
+          "description": "Saving a map loses some objects.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 155,
+          "description": "Exported JSON cannot be imported again.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 156,
+          "description": "Importing malformed JSON crashes the editor.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 157,
+          "description": "Large maps freeze the browser.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 158,
+          "description": "Map names accept invalid or excessively long input.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 159,
+          "description": "Duplicate map names cause overwriting.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 160,
+          "description": "Published maps do not appear in community maps.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 161,
+          "description": "Deleted maps remain accessible.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 162,
+          "description": "Map previews do not match actual maps.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 163,
+          "description": "Changing map rules does not persist.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 164,
+          "description": "Using a custom map loads the wrong map.",
+          "status": "untested",
+          "priority": "High"
+        },
+        {
+          "id": 165,
+          "description": "Editing a map while a match is active corrupts the match.",
+          "status": "untested",
+          "priority": "High"
+        }
+      ]
+    },
+    {
+      "category_id": 10,
+      "category_name": "Mods and custom rules",
+      "default_priority": null,
+      "test_cases": [
+        {
+          "id": 166,
+          "description": "Removing a mod does not restore original unit statistics.",
+          "status": "untested"
+        },
+        {
+          "id": 167,
+          "description": "Mods unintentionally affect other maps.",
+          "status": "untested"
+        },
+        {
+          "id": 168,
+          "description": "Two incompatible mods crash the game.",
+          "status": "untested"
+        },
+        {
+          "id": 169,
+          "description": "Custom unit costs are ignored.",
+          "status": "untested"
+        },
+        {
+          "id": 170,
+          "description": "Custom unit damage values are ignored.",
+          "status": "untested"
+        },
+        {
+          "id": 171,
+          "description": "Custom projectile speeds are incorrect.",
+          "status": "untested"
+        },
+        {
+          "id": 172,
+          "description": "Custom armor values are not applied.",
+          "status": "untested"
+        },
+        {
+          "id": 173,
+          "description": "A mod creates units with zero health.",
+          "status": "untested"
+        },
+        {
+          "id": 174,
+          "description": "A mod creates units with negative movement speed.",
+          "status": "untested"
+        },
+        {
+          "id": 175,
+          "description": "Invalid JSON crashes the rules editor.",
+          "status": "untested"
+        },
+        {
+          "id": 176,
+          "description": "Applying JSON partially overwrites unrelated rules.",
+          "status": "untested"
+        },
+        {
+          "id": 177,
+          "description": "Resetting one unit resets every unit.",
+          "status": "untested"
+        },
+        {
+          "id": 178,
+          "description": "Exporting all rules omits certain variants.",
+          "status": "untested"
+        },
+        {
+          "id": 179,
+          "description": "Duplicate unit definitions produce inconsistent behavior.",
+          "status": "untested"
+        },
+        {
+          "id": 180,
+          "description": "Multiplayer clients use different mod versions.",
+          "status": "untested"
+        },
+        {
+          "id": 181,
+          "description": "Players can join a modded match without the required mod.",
+          "status": "untested"
+        },
+        {
+          "id": 182,
+          "description": "Modded replays cannot be reproduced correctly.",
+          "status": "untested"
+        }
+      ]
+    },
+    {
+      "category_id": 11,
+      "category_name": "Replays",
+      "default_priority": null,
+      "test_cases": [
+        {
+          "id": 183,
+          "description": "Replay recording misses some commands.",
+          "status": "untested"
+        },
+        {
+          "id": 184,
+          "description": "Replay playback produces different combat outcomes.",
+          "status": "untested"
+        },
+        {
+          "id": 185,
+          "description": "Replay playback gets stuck at a specific timestamp.",
+          "status": "untested"
+        },
+        {
+          "id": 186,
+          "description": "Seeking backwards corrupts unit positions.",
+          "status": "untested"
+        },
+        {
+          "id": 187,
+          "description": "Seeking forwards skips important events.",
+          "status": "untested"
+        },
+        {
+          "id": 188,
+          "description": "Replay speed changes affect the wrong simulation variables.",
+          "status": "untested"
+        },
+        {
+          "id": 189,
+          "description": "Saving a replay produces an empty file.",
+          "status": "untested"
+        },
+        {
+          "id": 190,
+          "description": "Large replays crash the browser.",
+          "status": "untested"
+        },
+        {
+          "id": 191,
+          "description": "Replay files can be imported with invalid data.",
+          "status": "untested"
+        },
+        {
+          "id": 192,
+          "description": "Replay playback does not restore the correct game state.",
+          "status": "untested"
+        },
+        {
+          "id": 193,
+          "description": "Replay files contain incorrect player names.",
+          "status": "untested"
+        },
+        {
+          "id": 194,
+          "description": "The last replay is overwritten unexpectedly.",
+          "status": "untested"
+        },
+        {
+          "id": 195,
+          "description": "Replays become incompatible after changing game versions.",
+          "status": "untested"
+        },
+        {
+          "id": 196,
+          "description": "Replays fail when custom mods are involved.",
+          "status": "untested"
+        }
+      ]
+    },
+    {
+      "category_id": 12,
+      "category_name": "Ranked play and matchmaking",
+      "default_priority": null,
+      "test_cases": [
+        {
+          "id": 197,
+          "description": "Players are matched with opponents outside the allowed rating range.",
+          "status": "untested"
+        },
+        {
+          "id": 198,
+          "description": "Players receive points for an invalid match.",
+          "status": "untested"
+        },
+        {
+          "id": 199,
+          "description": "Players lose points after a disconnect that should not count.",
+          "status": "untested"
+        },
+        {
+          "id": 200,
+          "description": "Repeated matches against the same opponent inflate rankings.",
+          "status": "untested"
+        },
+        {
+          "id": 201,
+          "description": "Draws are calculated incorrectly.",
+          "status": "untested"
+        },
+        {
+          "id": 202,
+          "description": "Leaderboard positions do not update.",
+          "status": "untested"
+        },
+        {
+          "id": 203,
+          "description": "Two players can occupy the same ranking position incorrectly.",
+          "status": "untested"
+        },
+        {
+          "id": 204,
+          "description": "Matchmaking never finds an opponent.",
+          "status": "untested"
+        },
+        {
+          "id": 205,
+          "description": "Cancelling matchmaking does not actually cancel the search.",
+          "status": "untested"
+        },
+        {
+          "id": 206,
+          "description": "Extending the search range does not change matchmaking criteria.",
+          "status": "untested"
+        },
+        {
+          "id": 207,
+          "description": "A player can join multiple ranked queues simultaneously.",
+          "status": "untested"
+        },
+        {
+          "id": 208,
+          "description": "Ranked matches can start with an invalid map.",
+          "status": "untested"
+        },
+        {
+          "id": 209,
+          "description": "Match results are recorded twice.",
+          "status": "untested"
+        },
+        {
+          "id": 210,
+          "description": "Players can manipulate their ranking by repeatedly resigning.",
+          "status": "untested"
+        }
+      ]
+    },
+    {
+      "category_id": 13,
+      "category_name": "Clans and social features",
+      "default_priority": null,
+      "test_cases": [
+        {
+          "id": 211,
+          "description": "Two clans can have identical names when uniqueness is required.",
+          "status": "untested"
+        },
+        {
+          "id": 212,
+          "description": "Players can join multiple clans.",
+          "status": "untested"
+        },
+        {
+          "id": 213,
+          "description": "Clan invitations can be accepted after expiring.",
+          "status": "untested"
+        },
+        {
+          "id": 214,
+          "description": "A former clan member retains administrative permissions.",
+          "status": "untested"
+        },
+        {
+          "id": 215,
+          "description": "Clan leaders cannot remove inactive members.",
+          "status": "untested"
+        },
+        {
+          "id": 216,
+          "description": "Clan emblems fail to save.",
+          "status": "untested"
+        },
+        {
+          "id": 217,
+          "description": "Invalid emblem data breaks the clan page.",
+          "status": "untested"
+        },
+        {
+          "id": 218,
+          "description": "Clan ownership becomes lost after the leader leaves.",
+          "status": "untested"
+        },
+        {
+          "id": 219,
+          "description": "Invitations are sent to the wrong username.",
+          "status": "untested"
+        },
+        {
+          "id": 220,
+          "description": "Clan membership does not update after reconnecting.",
+          "status": "untested"
+        },
+        {
+          "id": 221,
+          "description": "Clan reports cannot be submitted.",
+          "status": "untested"
+        },
+        {
+          "id": 222,
+          "description": "Clan moderation actions affect the wrong clan.",
+          "status": "untested"
+        }
+      ]
+    },
+    {
+      "category_id": 14,
+      "category_name": "Login, accounts and authentication",
+      "default_priority": null,
+      "test_cases": [
+        {
+          "id": 223,
+          "description": "Account creation accepts duplicate usernames.",
+          "status": "untested"
+        },
+        {
+          "id": 224,
+          "description": "Account creation accepts duplicate email addresses.",
+          "status": "untested"
+        },
+        {
+          "id": 225,
+          "description": "Invalid email formats are accepted.",
+          "status": "untested"
+        },
+        {
+          "id": 226,
+          "description": "Password validation differs between registration and login.",
+          "status": "untested"
+        },
+        {
+          "id": 227,
+          "description": "Password reset links can be reused.",
+          "status": "untested"
+        },
+        {
+          "id": 228,
+          "description": "Expired password reset links remain valid.",
+          "status": "untested"
+        },
+        {
+          "id": 229,
+          "description": "Email verification does not update account status.",
+          "status": "untested"
+        },
+        {
+          "id": 230,
+          "description": "Verification emails are sent multiple times.",
+          "status": "untested"
+        },
+        {
+          "id": 231,
+          "description": "Signing out does not invalidate the current session.",
+          "status": "untested"
+        },
+        {
+          "id": 232,
+          "description": "Sessions remain active after password changes.",
+          "status": "untested"
+        },
+        {
+          "id": 233,
+          "description": "Login fails after refreshing the page.",
+          "status": "untested"
+        },
+        {
+          "id": 234,
+          "description": "Account creation succeeds but the account is not saved.",
+          "status": "untested"
+        },
+        {
+          "id": 235,
+          "description": "Special characters in usernames break profile displays.",
+          "status": "untested"
+        },
+        {
+          "id": 236,
+          "description": "Username changes cause ranking records to disappear.",
+          "status": "untested"
+        },
+        {
+          "id": 237,
+          "description": "Two simultaneous login requests create inconsistent sessions.",
+          "status": "untested"
+        }
+      ]
+    },
+    {
+      "category_id": 15,
+      "category_name": "User interface and controls",
+      "default_priority": null,
+      "test_cases": [
+        {
+          "id": 238,
+          "description": "Buttons remain clickable while loading.",
+          "status": "untested"
+        },
+        {
+          "id": 239,
+          "description": "Double-clicking a button triggers duplicate actions.",
+          "status": "untested"
+        },
+        {
+          "id": 240,
+          "description": "Menus remain open after switching screens.",
+          "status": "untested"
+        },
+        {
+          "id": 241,
+          "description": "Closing a menu accidentally triggers an underlying button.",
+          "status": "untested"
+        },
+        {
+          "id": 242,
+          "description": "Keyboard shortcuts work while typing in chat.",
+          "status": "untested"
+        },
+        {
+          "id": 243,
+          "description": "Escape cancels the wrong action.",
+          "status": "untested"
+        },
+        {
+          "id": 244,
+          "description": "Fullscreen mode fails on certain browsers.",
+          "status": "untested"
+        },
+        {
+          "id": 245,
+          "description": "Mouse lock remains active after exiting fullscreen.",
+          "status": "untested"
+        },
+        {
+          "id": 246,
+          "description": "Mouse lock cannot be released with Escape.",
+          "status": "untested"
+        },
+        {
+          "id": 247,
+          "description": "Camera movement continues after the game is paused.",
+          "status": "untested"
+        },
+        {
+          "id": 248,
+          "description": "Zoom causes the cursor to select the wrong object.",
+          "status": "untested"
+        },
+        {
+          "id": 249,
+          "description": "Screen resizing misaligns battlefield coordinates.",
+          "status": "untested"
+        },
+        {
+          "id": 250,
+          "description": "HUD elements overlap at smaller resolutions.",
+          "status": "untested"
+        },
+        {
+          "id": 251,
+          "description": "The sidebar cannot be reopened after hiding it.",
+          "status": "untested"
+        },
+        {
+          "id": 252,
+          "description": "Sound continues playing after leaving the match.",
+          "status": "untested"
+        },
+        {
+          "id": 253,
+          "description": "Volume settings reset after refreshing.",
+          "status": "untested"
+        },
+        {
+          "id": 254,
+          "description": "Auto fullscreen activates unexpectedly.",
+          "status": "untested"
+        },
+        {
+          "id": 255,
+          "description": "Touch controls interfere with normal scrolling.",
+          "status": "untested"
+        },
+        {
+          "id": 256,
+          "description": "Drag selection triggers unintended camera movement.",
+          "status": "untested"
+        },
+        {
+          "id": 257,
+          "description": "UI tooltips remain visible after changing screens.",
+          "status": "untested"
+        }
+      ]
+    },
+    {
+      "category_id": 16,
+      "category_name": "Performance, browser and stability",
+      "default_priority": null,
+      "test_cases": [
+        {
+          "id": 258,
+          "description": "Memory usage increases continuously during long matches.",
+          "status": "untested"
+        },
+        {
+          "id": 259,
+          "description": "CPU usage becomes excessive with large armies.",
+          "status": "untested"
+        },
+        {
+          "id": 260,
+          "description": "Large battles cause severe frame-rate drops.",
+          "status": "untested"
+        },
+        {
+          "id": 261,
+          "description": "The game freezes when many projectiles appear simultaneously.",
+          "status": "untested"
+        },
+        {
+          "id": 262,
+          "description": "The browser crashes when loading large community maps.",
+          "status": "untested"
+        },
+        {
+          "id": 263,
+          "description": "Audio playback causes performance problems.",
+          "status": "untested"
+        },
+        {
+          "id": 264,
+          "description": "Switching tabs causes simulation timing errors.",
+          "status": "untested"
+        },
+        {
+          "id": 265,
+          "description": "Returning from sleep causes multiplayer desynchronization.",
+          "status": "untested"
+        },
+        {
+          "id": 266,
+          "description": "The game fails to load after a network interruption.",
+          "status": "untested"
+        },
+        {
+          "id": 267,
+          "description": "Asset downloads restart unnecessarily.",
+          "status": "untested"
+        },
+        {
+          "id": 268,
+          "description": "A failed asset download leaves the loading screen stuck.",
+          "status": "untested"
+        },
+        {
+          "id": 269,
+          "description": "The Retry download button fails to recover from an incomplete download.",
+          "status": "untested"
+        },
+        {
+          "id": 270,
+          "description": "The game behaves differently across Chrome, Firefox and Safari.",
+          "status": "untested"
+        },
+        {
+          "id": 271,
+          "description": "Low-memory devices experience crashes.",
+          "status": "untested"
+        },
+        {
+          "id": 272,
+          "description": "The game continues consuming resources after leaving a match.",
+          "status": "untested"
+        },
+        {
+          "id": 273,
+          "description": "Graphics settings do not actually change rendering quality.",
+          "status": "untested"
+        },
+        {
+          "id": 274,
+          "description": "The game runs incorrectly at high refresh rates.",
+          "status": "untested"
+        }
+      ]
+    },
+    {
+      "category_id": 17,
+      "category_name": "Game speed, pausing and simulation",
+      "default_priority": null,
+      "test_cases": [
+        {
+          "id": 275,
+          "description": "Pausing stops the player but not the AI.",
+          "status": "untested"
+        },
+        {
+          "id": 276,
+          "description": "Projectiles continue moving while paused.",
+          "status": "untested"
+        },
+        {
+          "id": 277,
+          "description": "Production continues while paused.",
+          "status": "untested"
+        },
+        {
+          "id": 278,
+          "description": "Game speed affects one army differently from another.",
+          "status": "untested"
+        },
+        {
+          "id": 279,
+          "description": "Speed changes cause units to teleport.",
+          "status": "untested"
+        },
+        {
+          "id": 280,
+          "description": "Time acceleration causes resource calculations to become inaccurate.",
+          "status": "untested"
+        },
+        {
+          "id": 281,
+          "description": "Orders issued in Plan mode execute immediately.",
+          "status": "untested"
+        },
+        {
+          "id": 282,
+          "description": "Plan mode loses queued commands after resuming.",
+          "status": "untested"
+        },
+        {
+          "id": 283,
+          "description": "A pause/unpause sequence duplicates commands.",
+          "status": "untested"
+        },
+        {
+          "id": 284,
+          "description": "Simulation timers drift during long matches.",
+          "status": "untested"
+        },
+        {
+          "id": 285,
+          "description": "The game becomes unstable at maximum speed.",
+          "status": "untested"
+        }
+      ]
+    },
+    {
+      "category_id": 18,
+      "category_name": "Special abilities, missiles and upgrades",
+      "default_priority": null,
+      "test_cases": [
+        {
+          "id": 286,
+          "description": "Missiles can be launched without sufficient resources.",
+          "status": "untested"
+        },
+        {
+          "id": 287,
+          "description": "Missile silos continue loading after destruction.",
+          "status": "untested"
+        },
+        {
+          "id": 288,
+          "description": "Cancelling missile production refunds too much money.",
+          "status": "untested"
+        },
+        {
+          "id": 289,
+          "description": "Cancelling missile production refunds money above the storage cap.",
+          "status": "untested"
+        },
+        {
+          "id": 290,
+          "description": "Multiple silos accidentally share the same missile queue.",
+          "status": "untested"
+        },
+        {
+          "id": 291,
+          "description": "Fire All launches more missiles than are ready.",
+          "status": "untested"
+        },
+        {
+          "id": 292,
+          "description": "Fire All ignores marked targets.",
+          "status": "untested"
+        },
+        {
+          "id": 293,
+          "description": "Missiles target friendly units.",
+          "status": "untested"
+        },
+        {
+          "id": 294,
+          "description": "Radar remains active after its building is destroyed.",
+          "status": "untested"
+        },
+        {
+          "id": 295,
+          "description": "Bomber strikes launch without a Helipad.",
+          "status": "untested"
+        },
+        {
+          "id": 296,
+          "description": "Beam weapons fire without the required Command Relay.",
+          "status": "untested"
+        },
+        {
+          "id": 297,
+          "description": "Strike cooldowns reset after reconnecting.",
+          "status": "untested"
+        },
+        {
+          "id": 298,
+          "description": "Upgrades apply twice when multiple Armories finish simultaneously.",
+          "status": "untested"
+        },
+        {
+          "id": 299,
+          "description": "Upgrades affect units produced before the upgrade when they shouldn't.",
+          "status": "untested"
+        },
+        {
+          "id": 300,
+          "description": "Upgrades disappear after a building is destroyed.",
+          "status": "untested"
+        },
+        {
+          "id": 301,
+          "description": "Offensive, Balanced and Defensive advancement choices can be switched mid-match.",
+          "status": "untested"
+        },
+        {
+          "id": 302,
+          "description": "Multiple Armories incorrectly share advancement progress.",
+          "status": "untested"
+        },
+        {
+          "id": 303,
+          "description": "An upgrade remains available after the player has already purchased it.",
+          "status": "untested"
+        }
+      ]
+    },
+    {
+      "category_id": 19,
+      "category_name": "Sound, music and notifications",
+      "default_priority": null,
+      "test_cases": [
+        {
+          "id": 304,
+          "description": "Music continues after disabling it.",
+          "status": "untested"
+        },
+        {
+          "id": 305,
+          "description": "Music restarts every time a menu opens.",
+          "status": "untested"
+        },
+        {
+          "id": 306,
+          "description": "Sound effects play twice.",
+          "status": "untested"
+        },
+        {
+          "id": 307,
+          "description": "Music volume and button volume are mixed up.",
+          "status": "untested"
+        },
+        {
+          "id": 308,
+          "description": "Notifications appear when the setting is disabled.",
+          "status": "untested"
+        },
+        {
+          "id": 309,
+          "description": "Notifications fail to appear when enabled.",
+          "status": "untested"
+        },
+        {
+          "id": 310,
+          "description": "New-room notifications trigger for private rooms.",
+          "status": "untested"
+        },
+        {
+          "id": 311,
+          "description": "Notification sounds play after leaving the game.",
+          "status": "untested"
+        },
+        {
+          "id": 312,
+          "description": "Soundtrack repeat mode does not work correctly.",
+          "status": "untested"
+        }
+      ]
+    },
+    {
+      "category_id": 20,
+      "category_name": "Data integrity and persistence",
+      "default_priority": null,
+      "test_cases": [
+        {
+          "id": 313,
+          "description": "Game settings disappear after refreshing.",
+          "status": "untested"
+        },
+        {
+          "id": 314,
+          "description": "Saved maps disappear after signing out.",
+          "status": "untested"
+        },
+        {
+          "id": 315,
+          "description": "Locally saved rules become corrupted.",
+          "status": "untested"
+        },
+        {
+          "id": 316,
+          "description": "Map exports contain outdated rules.",
+          "status": "untested"
+        },
+        {
+          "id": 317,
+          "description": "Game state is lost after a browser crash.",
+          "status": "untested"
+        },
+        {
+          "id": 318,
+          "description": "Account settings overwrite local settings unexpectedly.",
+          "status": "untested"
+        },
+        {
+          "id": 319,
+          "description": "Multiple browser tabs overwrite each other's data.",
+          "status": "untested"
+        },
+        {
+          "id": 320,
+          "description": "A partially completed save replaces a valid previous save.",
+          "status": "untested"
+        },
+        {
+          "id": 321,
+          "description": "The game loads outdated cached data.",
+          "status": "untested"
+        },
+        {
+          "id": 322,
+          "description": "A game update makes previously saved maps unusable.",
+          "status": "untested"
+        },
+        {
+          "id": 323,
+          "description": "Replay files become corrupted after interrupted downloads.",
+          "status": "untested"
+        },
+        {
+          "id": 324,
+          "description": "Changes to a custom map are saved without the user's confirmation.",
+          "status": "untested"
+        }
+      ]
+    }
+  ],
+  "priority_exploit_candidates": [
+    {
+      "id": 116,
+      "potential_exploit": "Client-side resource manipulation",
+      "severity": "Critical"
+    },
+    {
+      "id": 127,
+      "potential_exploit": "Duplicate reward submission",
+      "severity": "Critical"
+    },
+    {
+      "id": 129,
+      "potential_exploit": "Duplicate units through reconnecting",
+      "severity": "Critical"
+    },
+    {
+      "id": 49,
+      "potential_exploit": "Refund manipulation",
+      "severity": "High"
+    },
+    {
+      "id": 53,
+      "potential_exploit": "Spending unavailable resources",
+      "severity": "High"
+    },
+    {
+      "id": 70,
+      "potential_exploit": "Building on top of enemy units",
+      "severity": "High"
+    },
+    {
+      "id": 103,
+      "potential_exploit": "Multiplayer speed manipulation",
+      "severity": "Critical"
+    },
+    {
+      "id": 123,
+      "potential_exploit": "Fake victory messages",
+      "severity": "Critical"
+    },
+    {
+      "id": 177,
+      "potential_exploit": "Resetting all rules through one-item reset",
+      "severity": "High"
+    },
+    {
+      "id": 200,
+      "potential_exploit": "Ranking inflation through repeated opponents",
+      "severity": "High"
+    },
+    {
+      "id": 208,
+      "potential_exploit": "Invalid ranked map selection",
+      "severity": "High"
+    },
+    {
+      "id": 245,
+      "potential_exploit": "Mouse lock persists after exiting fullscreen",
+      "severity": "Medium"
+    }
+  ],
+  "recommended_testing_order": {
+    "Critical gameplay": [
+      "Test resource duplication",
+      "Test free unit production",
+      "Test refund calculations",
+      "Test simultaneous combat",
+      "Test victory conditions"
+    ],
+    "Multiplayer": [
+      "Test reconnecting",
+      "Test duplicate commands",
+      "Test host disconnection",
+      "Test synchronization",
+      "Test unauthorized commands"
+    ],
+    "Maps and mods": [
+      "Test malformed map imports",
+      "Test invalid unit statistics",
+      "Test map saving and loading",
+      "Test incompatible mods"
+    ],
+    "Stability": [
+      "Test long matches",
+      "Test maximum game speed",
+      "Test large armies",
+      "Test interrupted downloads"
+    ]
+  },
+  "summary_recommendation": "Start with multiplayer synchronization, economy exploits, refunds, unit production, map import/export, and replay consistency."
+}
